@@ -1,0 +1,15 @@
+﻿major_no,major_name,specialization_no,specialization_name,cutoff_score,cutoff_raw
+1,Cơ kỹ thuật,1,Thiết bị bay đặc biệt,11.75,"11,75"
+1,Cơ kỹ thuật,2,Cơ kỹ thuật,13.00,"13,00"
+2,Kỹ thuật cơ khí,3,Kỹ thuật cơ khí,11.50,"11,50"
+3,Kỹ thuật điều khiển và tự động hoá,4,Tự động hóa,12.00,"12,00"
+3,Kỹ thuật điều khiển và tự động hoá,5,Kỹ thuật y sinh,11.00,"11,00"
+4,Kỹ thuật điện tử,6,Kỹ thuật điện tử,10.50,"10,50"
+4,Kỹ thuật điện tử,7,Thiết kế vi mạch,,-
+5,Kỹ thuật cơ điện tử,8,Cơ điện tử,12.25,"12,25"
+6,Kỹ thuật xây dựng,9,Xây dựng dân dụng và công nghiệp,12.75,"12,75"
+7,Kỹ thuật hoá học,10,Kỹ thuật hoá học,12.50,"12,50"
+8,Khoa học máy tính,11,Khoa học máy tính,10.50,"10,50"
+9,An toàn thông tin,12,An toàn thông tin,10.75,"10,75"
+10,Quản lý khoa học và công nghệ,13,Quản lý khoa học và công nghệ,12.00,"12,00"
+11,Kỹ thuật cơ khí động lực,14,Kỹ thuật cơ khí động lực,13.00,"13,00"
